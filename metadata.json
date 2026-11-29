@@ -1,0 +1,6 @@
+{
+  "name": "Misi Air Jernih — MPI STEM IPA SMP Kelas VII",
+  "description": "Multimedia Pembelajaran Interaktif (MPI) STEM berbahasa Indonesia untuk IPA SMP Kelas VII tentang pencemaran air dan rekayasa filter air dari bahan murah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
